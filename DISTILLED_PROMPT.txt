@@ -1,0 +1,3 @@
+# Distilled Prompt
+
+Create a Python Streamlit app that simulates a payments platform and bank settlements using pandas. Generate transactions and settlements, intentionally inject discrepancies (cross-month settlement, aggregate rounding drift, duplicate settlement, and orphan refund), then reconcile by transaction_id. Display totals, amount comparisons, summary metrics, detailed discrepancy table, assumptions, configurable/randomized seeds, and an in-app test button that runs smoke tests similar to test.py.

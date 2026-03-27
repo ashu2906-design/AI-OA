@@ -1,0 +1,5 @@
+# What This Could Get Wrong In Production
+
+This simulation assumes transaction_id is the only reliable key, but real payment systems often need composite keys and status transitions, so matches can be incorrectly classified.
+It also simplifies settlement behavior to one or few entries per transaction, while real-world partial captures, chargebacks, and reversals create complex many-to-many mappings.\
+Finally, using floating-point arithmetic can introduce precision artifacts; production-grade reconciliation should use fixed-point decimal types and ledger-grade controls.
